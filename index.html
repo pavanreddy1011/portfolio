@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavan Kumar Reddy — Electrical &amp; Electronics Engineer</title>
+  <meta name="description" content="Portfolio of Pavan Kumar Reddy — B.Tech graduate in Electrical and Electronics Engineering. Explore engineering projects, technical skills, education, and contact details." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <canvas id="space-canvas" class="space-canvas" aria-hidden="true"></canvas>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Pavan Kumar Reddy Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg>
+        </span>
+        <span class="brand-text">Pavan<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Hire / Connect</a>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech Graduate &bull; Electrical &amp; Electronics Engineering</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Pavan Kumar Reddy</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            An Electrical &amp; Electronics Engineer passionate about power electronics, embedded systems, smart automation, and building clean, reliable software interfaces for hardware-driven solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="copy-email-hero" data-email="molakapavan15@gmail.com">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span>molakapavan15@gmail.com</span>
+            </button>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Degree</dt>
+              <dd>B.Tech (EEE)</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Born</dt>
+              <dd>28 Nov 2003</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Focus</dt>
+              <dd>Power, IoT &amp; Web</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Pavan Kumar Reddy"
+                class="portrait-img"
+                width="420"
+                height="500"
+              />
+              <div class="portrait-overlay">
+                <span class="mono-tag">EEE_GRAD // 2003</span>
+                <p class="portrait-name">Pavan Kumar Reddy</p>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-top" aria-hidden="true">
+              <span class="badge-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </span>
+              <div>
+                <small>Core Stream</small>
+                <strong>Electrical &amp; Electronics</strong>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom" aria-hidden="true">
+              <span class="badge-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <line x1="9" y1="1" x2="9" y2="4" />
+                  <line x1="15" y1="1" x2="15" y2="4" />
+                  <line x1="9" y1="20" x2="9" y2="23" />
+                  <line x1="15" y1="20" x2="15" y2="23" />
+                </svg>
+              </span>
+              <div>
+                <small>Engineering</small>
+                <strong>Embedded &amp; Smart Systems</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-desc">Bridging foundational electrical engineering principles with modern embedded intelligence and software tooling.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-story reveal">
+            <h3>Engineering mindset with practical execution</h3>
+            <p>
+              I am <strong>Pavan Kumar Reddy</strong>, a Bachelor of Technology graduate in <strong>Electrical and Electronics Engineering</strong>. My academic background spans electrical machines, power systems, control theory, and power electronics, complemented by hands-on interest in microcontroller programming and web-based monitoring dashboards.
+            </p>
+            <p>
+              I enjoy breaking down complex physical and digital systems—from designing fault-tolerant circuits and simulating energy conversion topologies to building clean interfaces that visualize real-time telemetry.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-chip">Circuit Analysis &amp; Simulation</div>
+              <div class="highlight-chip">Microcontroller Prototyping</div>
+              <div class="highlight-chip">Power Electronics</div>
+              <div class="highlight-chip">Frontend Web Development</div>
+            </div>
+          </article>
+
+          <aside class="card profile-specs reveal" aria-label="Personal information">
+            <div class="specs-header">
+              <span class="mono-tag">IDENTIFICATION_CARD</span>
+              <span class="specs-dot" aria-hidden="true"></span>
+            </div>
+            <dl class="specs-list">
+              <div class="spec-row">
+                <dt>Full Name</dt>
+                <dd>Pavan Kumar Reddy</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Date of Birth</dt>
+                <dd>28 / 11 / 2003</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Graduation</dt>
+                <dd>B.Tech &mdash; Electrical &amp; Electronics Engineering</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:molakapavan15@gmail.com" class="inline-link">molakapavan15@gmail.com</a>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt>Availability</dt>
+                <dd><span class="avail-badge">Open to Opportunities</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Capabilities</span>
+          <h2 class="section-title">Technical Skills &amp; Domains</h2>
+          <p class="section-desc">A cross-disciplinary toolkit covering core electrical engineering, embedded hardware, simulation, and software.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3>Power &amp; Electrical Systems</h3>
+            <p>Circuit analysis, power generation &amp; distribution, electrical machines, protection relays, and power electronics converters.</p>
+            <ul class="tag-list">
+              <li>Power Systems</li>
+              <li>Electrical Machines</li>
+              <li>Control Systems</li>
+              <li>Switchgear &amp; Protection</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <line x1="9" y1="1" x2="9" y2="4" />
+                <line x1="15" y1="1" x2="15" y2="4" />
+                <line x1="9" y1="20" x2="9" y2="23" />
+                <line x1="15" y1="20" x2="15" y2="23" />
+                <line x1="20" y1="9" x2="23" y2="9" />
+                <line x1="20" y1="14" x2="23" y2="14" />
+                <line x1="1" y1="9" x2="4" y2="9" />
+                <line x1="1" y1="14" x2="4" y2="14" />
+              </svg>
+            </div>
+            <h3>Embedded &amp; IoT Hardware</h3>
+            <p>Microcontroller interfacing, sensor acquisition, relay switching, and telemetry pipelines for smart monitoring setups.</p>
+            <ul class="tag-list">
+              <li>Arduino / ESP32</li>
+              <li>Embedded C</li>
+              <li>Sensors &amp; Actuators</li>
+              <li>PCB Fundamentals</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <h3>Simulation &amp; Analysis</h3>
+            <p>Modeling transient responses, inverter waveforms, PID tuning, and circuit schematics before physical prototyping.</p>
+            <ul class="tag-list">
+              <li>MATLAB / Simulink</li>
+              <li>Proteus / Multisim</li>
+              <li>AutoCAD Electrical</li>
+              <li>Signal Analysis</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Software &amp; Web Interfaces</h3>
+            <p>Building responsive web dashboards, clean UI components, and scripts to visualize engineering and sensor data.</p>
+            <ul class="tag-list">
+              <li>HTML5 &amp; CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>C / Python Basics</li>
+              <li>Git &amp; Tooling</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">03 / Showcase</span>
+            <h2 class="section-title">Featured Engineering Projects</h2>
+            <p class="section-desc">Representative EEE &amp; software projects. Select any project to inspect architecture and outcomes.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="power">Power Systems</button>
+            <button type="button" class="filter-btn" data-filter="embedded">Embedded &amp; IoT</button>
+            <button type="button" class="filter-btn" data-filter="software">Web &amp; Software</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Rendered dynamically from js/main.js with fallback static markup if JS disabled -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Academic Background</span>
+          <h2 class="section-title">Education &amp; Core Coursework</h2>
+          <p class="section-desc">Formal engineering training in Electrical and Electronics fundamentals and applied systems.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="mono-tag">UNDERGRADUATE DEGREE</span>
+                  <h3>Bachelor of Technology (B.Tech)</h3>
+                  <p class="timeline-subtitle">Stream: Electrical and Electronics Engineering (EEE)</p>
+                </div>
+                <span class="pill-badge">Graduate</span>
+              </div>
+              <p class="timeline-body">
+                Completed undergraduate engineering curriculum focused on electrical power generation, transmission, power electronics, analog &amp; digital electronics, control systems, and microprocessor applications.
+              </p>
+              <div class="coursework-grid">
+                <div class="course-pill">Power Systems &amp; Grid Protection</div>
+                <div class="course-pill">Power Electronics &amp; Drives</div>
+                <div class="course-pill">Electrical Machines (AC/DC)</div>
+                <div class="course-pill">Control Systems Engineering</div>
+                <div class="course-pill">Microprocessors &amp; Microcontrollers</div>
+                <div class="course-pill">Analog &amp; Digital Electronics</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Get in Touch</span>
+          <h2 class="section-title">Let&rsquo;s Connect</h2>
+          <p class="section-desc">Interested in collaborating on electrical engineering, IoT automation, or entry-level engineering roles? Send a message directly.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info reveal">
+            <h3>Direct Contact</h3>
+            <p>Reach out via email or use the quick message form. Your inquiry opens ready to send directly to my inbox.</p>
+
+            <div class="contact-card-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </span>
+              <div>
+                <small>Email Address</small>
+                <a href="mailto:molakapavan15@gmail.com" class="contact-value">molakapavan15@gmail.com</a>
+              </div>
+              <button type="button" class="btn-icon-copy" id="copy-email-contact" data-email="molakapavan15@gmail.com" aria-label="Copy email address" title="Copy email">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </span>
+              <div>
+                <small>Qualification</small>
+                <span class="contact-value">B.Tech in Electrical &amp; Electronics</span>
+              </div>
+            </div>
+
+            <div class="contact-card-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </span>
+              <div>
+                <small>Date of Birth</small>
+                <span class="contact-value">28 November 2003</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" placeholder="e.g. Ananya Sharma" required />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="sender-email">Your Email</label>
+                <input type="email" id="sender-email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Job Opportunity / Engineering Collaboration" required />
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about the role, project, or inquiry..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-text">Pavan Kumar Reddy<span class="accent">.</span></span>
+        <p>B.Tech &mdash; Electrical &amp; Electronics Engineering</p>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:molakapavan15@gmail.com" class="footer-link">molakapavan15@gmail.com</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <span class="mono-tag" id="modal-category">CATEGORY</span>
+      <h3 id="modal-title" class="modal-title">Project Title</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+
+      <div class="modal-section">
+        <h4>Key Highlights &amp; Architecture</h4>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Tools &amp; Technologies</h4>
+        <div id="modal-tags" class="tag-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
